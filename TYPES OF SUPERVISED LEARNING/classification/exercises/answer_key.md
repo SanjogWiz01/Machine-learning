@@ -1,0 +1,22 @@
+# Exercise Notes and Takeaways
+
+These are suggested observations after running each script in order.
+
+1. **Inspect the dataset:** `X` is 2D `(samples, features)` and `y` is 1D `(samples,)`. Always check class counts before choosing a metric.
+2. **Train/test split:** `stratify=y` keeps the positive-class share nearly identical across splits. Never fit preprocessing on the test rows.
+3. **Baseline:** A `most_frequent` dummy on the breast cancer data scores about 0.63. A useful model must beat that.
+4. **KNN pipeline:** Scaling and KNN together keep preprocessing tied to the training fold and give a high accuracy on iris.
+5. **Compare K:** Very small K is noisy; very large K can smooth over real class boundaries. Pick K from cross-validation on training data.
+6. **Logistic regression:** `max_iter=2_000` gives the solver room to converge on scaled features; `predict_proba` gives per-class scores.
+7. **Metrics:** Precision and recall answer different questions. Class 1 is malignant here, so missed positives (false negatives) are the costly error.
+8. **Confusion matrix:** Rows are true labels and columns are predictions. The off-diagonal cells show false positives (top-right) and false negatives (bottom-left).
+9. **Scaling matters:** Features with large ranges dominate Euclidean distance, so unscaled KNN performs noticeably worse than scaled KNN.
+10. **Decision tree:** `feature_importances_` and `export_text` make rules readable, but a single deep tree can overfit.
+11. **Random forest:** Averaging many decorrelated trees usually improves cross-validation accuracy and reduces variance.
+12. **Text classification:** `CountVectorizer` converts messages into word-count features; `MultinomialNB` works well with count data. With only eight messages, treat the score as a demo, not evidence of quality.
+13. **Imbalanced classes:** Accuracy looks high even when the rare class is missed. `class_weight="balanced"` and balanced accuracy / recall expose the difference.
+14. **ROC AUC:** AUC summarises ranking quality across thresholds and is less sensitive to class balance than accuracy.
+15. **Cross-validation:** A single split's score changes with its seed; averaging across stratified folds is a more stable estimate.
+16. **Grid search:** Double-underscore names address parameters inside pipeline steps. Tune on training data only, then score once on the held-out test set.
+17. **Save and load:** `joblib.dump` / `joblib.load` persist the whole pipeline, including its fitted scaler, so preprocessing is not forgotten at inference time.
+18. **Predict one sample:** A single sample must still be a 2D array `(1, n_features)`, matching the columns seen during training.

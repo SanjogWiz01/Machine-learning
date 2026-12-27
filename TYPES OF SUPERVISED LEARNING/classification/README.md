@@ -9,6 +9,8 @@ This folder is a beginner-friendly guide to **classification**, a type of superv
 3. `03_classification_metrics.py` demonstrates accuracy, precision, recall, F1, a confusion matrix, and cross-validation.
 4. `classification_cheatsheet.md` is a quick reference for the main concepts and workflow.
 5. `knn_cheatsheet.md` is a focused KNN reference.
+6. `summary.md` collects KNN, regression, and quick-reference notes.
+7. `exercises/` contains 18 short practice scripts with an `answer_key.md` for suggested takeaways.
 
 ## Setup and run
 
