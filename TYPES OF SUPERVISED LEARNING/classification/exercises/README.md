@@ -48,5 +48,6 @@ python 01_inspect_dataset.py
 | 28 | `28_multiclass_ovr.py` | Compare one-vs-rest and multinomial logistic regression |
 | 29 | `29_online_learning_sgd.py` | Learn incrementally from mini-batches with partial_fit |
 | 30 | `30_voting_ensemble.py` | Combine models with hard and soft voting |
+| 31 | `31_stacking_ensemble.py` | Stack base models with a meta-learner |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
