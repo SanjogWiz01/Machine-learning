@@ -38,5 +38,6 @@ python 01_inspect_dataset.py
 | 18 | `18_predict_one_sample.py` | Predict one new example with the right shape |
 | 19 | `19_support_vector_machine.py` | Compare linear and RBF SVM kernels |
 | 20 | `20_polynomial_features.py` | Compare polynomial degrees on curved boundaries |
+| 21 | `21_column_transformer.py` | Preprocess numeric and categorical columns together |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
