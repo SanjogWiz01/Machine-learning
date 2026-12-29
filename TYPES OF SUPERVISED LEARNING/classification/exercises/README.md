@@ -44,5 +44,6 @@ python 01_inspect_dataset.py
 | 24 | `24_precision_recall_curve.py` | Precision-recall curve and average precision |
 | 25 | `25_decision_threshold.py` | Move probability threshold to trade precision for recall |
 | 26 | `26_probability_calibration.py` | Check probability calibration with Brier score |
+| 27 | `27_permutation_importance.py` | Measure feature importance by shuffling test columns |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
