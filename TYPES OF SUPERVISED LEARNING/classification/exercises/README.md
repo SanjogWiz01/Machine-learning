@@ -46,5 +46,6 @@ python 01_inspect_dataset.py
 | 26 | `26_probability_calibration.py` | Check probability calibration with Brier score |
 | 27 | `27_permutation_importance.py` | Measure feature importance by shuffling test columns |
 | 28 | `28_multiclass_ovr.py` | Compare one-vs-rest and multinomial logistic regression |
+| 29 | `29_online_learning_sgd.py` | Learn incrementally from mini-batches with partial_fit |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
