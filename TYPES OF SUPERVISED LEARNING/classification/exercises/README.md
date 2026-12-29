@@ -42,5 +42,6 @@ python 01_inspect_dataset.py
 | 22 | `22_missing_values.py` | Impute missing values inside cross-validation |
 | 23 | `23_validation_curve.py` | Trace training and validation scores across C |
 | 24 | `24_precision_recall_curve.py` | Precision-recall curve and average precision |
+| 25 | `25_decision_threshold.py` | Move probability threshold to trade precision for recall |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
