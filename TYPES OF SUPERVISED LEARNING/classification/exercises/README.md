@@ -52,5 +52,6 @@ python 01_inspect_dataset.py
 | 32 | `32_gradient_boosting.py` | Compare gradient boosting with random forests and trees |
 | 33 | `33_extra_trees.py` | Compare ExtraTrees with random forests |
 | 34 | `34_feature_selection_leakage.py` | Avoid feature selection leakage with pipelines |
+| 35 | `35_pca_pipeline.py` | Reduce dimensionality with PCA inside a pipeline |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
