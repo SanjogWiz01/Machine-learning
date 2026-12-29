@@ -21,4 +21,4 @@ These are suggested observations after running each script in order.
 17. **Save and load:** `joblib.dump` / `joblib.load` persist the whole pipeline, including its fitted scaler, so preprocessing is not forgotten at inference time.
 18. **Predict one sample:** A single sample must still be a 2D array `(1, n_features)`, matching the columns seen during training.
 19. **Support vector machine:** SVMs are sensitive to feature scale, so keep `StandardScaler` in the pipeline. Only the support vectors determine the boundary; linear and RBF kernels can perform similarly on well-separated data.
-20. **Polynomial features:** A straight-line model struggles on curved boundaries like `make_moons`. `PolynomialFeatures` adds squared and interaction terms so logistic regression can draw curves without changing the solver.
+20. **Polynomial features:** `PolynomialFeatures` lets linear logistic regression draw curved boundaries. On parallel `make_moons` curves, degree 2 (a single parabola) still underfits while degree 3 follows the bend much better; higher degrees also multiply the number of features and can overfit.
