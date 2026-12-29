@@ -47,5 +47,6 @@ python 01_inspect_dataset.py
 | 27 | `27_permutation_importance.py` | Measure feature importance by shuffling test columns |
 | 28 | `28_multiclass_ovr.py` | Compare one-vs-rest and multinomial logistic regression |
 | 29 | `29_online_learning_sgd.py` | Learn incrementally from mini-batches with partial_fit |
+| 30 | `30_voting_ensemble.py` | Combine models with hard and soft voting |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
