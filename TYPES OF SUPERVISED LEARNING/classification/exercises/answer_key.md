@@ -20,3 +20,5 @@ These are suggested observations after running each script in order.
 16. **Grid search:** Double-underscore names address parameters inside pipeline steps. Tune on training data only, then score once on the held-out test set.
 17. **Save and load:** `joblib.dump` / `joblib.load` persist the whole pipeline, including its fitted scaler, so preprocessing is not forgotten at inference time.
 18. **Predict one sample:** A single sample must still be a 2D array `(1, n_features)`, matching the columns seen during training.
+19. **Support vector machine:** SVMs are sensitive to feature scale, so keep `StandardScaler` in the pipeline. Only the support vectors determine the boundary; linear and RBF kernels can perform similarly on well-separated data.
+20. **Polynomial features:** A straight-line model struggles on curved boundaries like `make_moons`. `PolynomialFeatures` adds squared and interaction terms so logistic regression can draw curves without changing the solver.

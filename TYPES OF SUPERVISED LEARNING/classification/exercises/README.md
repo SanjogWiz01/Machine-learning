@@ -36,5 +36,7 @@ python 01_inspect_dataset.py
 | 16 | `16_grid_search.py` | Tune hyperparameters with cross-validation |
 | 17 | `17_save_and_load_model.py` | Save a fitted model and reload it |
 | 18 | `18_predict_one_sample.py` | Predict one new example with the right shape |
+| 19 | `19_support_vector_machine.py` | Compare linear and RBF SVM kernels |
+| 20 | `20_polynomial_features.py` | Fit curved boundaries with polynomial features |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
