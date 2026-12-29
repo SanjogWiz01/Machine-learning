@@ -11,6 +11,7 @@ This folder is a beginner-friendly guide to **classification**, a type of superv
 5. `knn_cheatsheet.md` is a focused KNN reference.
 6. `summary.md` collects KNN, regression, and quick-reference notes.
 7. `exercises/` contains 18 short practice scripts with an `answer_key.md` for suggested takeaways.
+8. `model_evaluation_guide.md` explains how to choose metrics, avoid leakage, and tune models safely.
 
 ## Setup and run
 
