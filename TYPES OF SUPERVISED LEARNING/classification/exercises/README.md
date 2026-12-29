@@ -39,5 +39,6 @@ python 01_inspect_dataset.py
 | 19 | `19_support_vector_machine.py` | Compare linear and RBF SVM kernels |
 | 20 | `20_polynomial_features.py` | Compare polynomial degrees on curved boundaries |
 | 21 | `21_column_transformer.py` | Preprocess numeric and categorical columns together |
+| 22 | `22_missing_values.py` | Impute missing values inside cross-validation |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.

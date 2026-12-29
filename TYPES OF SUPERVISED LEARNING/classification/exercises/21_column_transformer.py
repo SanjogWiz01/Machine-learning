@@ -1,5 +1,6 @@
 """Exercise 21: preprocess numeric and categorical columns differently."""
 
+import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
@@ -12,8 +13,8 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 df = pd.DataFrame({
     "age": [25, 45, None, 35, 52, 29, None, 41, 33, 60, 28, 48],
     "income": [40, 80, 65, None, 110, 45, 55, 90, 50, 120, 38, 85],
-    "city": ["Kathmandu", "Pokhara", "Kathmandu", None, "Pokhara", "Lalitpur",
-             "Kathmandu", None, "Lalitpur", "Pokhara", "Kathmandu", "Pokhara"],
+    "city": ["Kathmandu", "Pokhara", "Kathmandu", np.nan, "Pokhara", "Lalitpur",
+             "Kathmandu", np.nan, "Lalitpur", "Pokhara", "Kathmandu", "Pokhara"],
     "bought": [0, 1, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1],
 })
 X = df.drop(columns="bought")
