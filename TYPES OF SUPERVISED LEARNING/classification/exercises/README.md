@@ -45,5 +45,6 @@ python 01_inspect_dataset.py
 | 25 | `25_decision_threshold.py` | Move probability threshold to trade precision for recall |
 | 26 | `26_probability_calibration.py` | Check probability calibration with Brier score |
 | 27 | `27_permutation_importance.py` | Measure feature importance by shuffling test columns |
+| 28 | `28_multiclass_ovr.py` | Compare one-vs-rest and multinomial logistic regression |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
