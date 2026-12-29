@@ -50,5 +50,6 @@ python 01_inspect_dataset.py
 | 30 | `30_voting_ensemble.py` | Combine models with hard and soft voting |
 | 31 | `31_stacking_ensemble.py` | Stack base models with a meta-learner |
 | 32 | `32_gradient_boosting.py` | Compare gradient boosting with random forests and trees |
+| 33 | `33_extra_trees.py` | Compare ExtraTrees with random forests |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
