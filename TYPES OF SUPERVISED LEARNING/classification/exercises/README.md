@@ -51,5 +51,6 @@ python 01_inspect_dataset.py
 | 31 | `31_stacking_ensemble.py` | Stack base models with a meta-learner |
 | 32 | `32_gradient_boosting.py` | Compare gradient boosting with random forests and trees |
 | 33 | `33_extra_trees.py` | Compare ExtraTrees with random forests |
+| 34 | `34_feature_selection_leakage.py` | Avoid feature selection leakage with pipelines |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
