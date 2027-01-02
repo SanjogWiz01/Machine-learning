@@ -53,5 +53,16 @@ python 01_inspect_dataset.py
 | 33 | `33_extra_trees.py` | Compare ExtraTrees with random forests |
 | 34 | `34_feature_selection_leakage.py` | Avoid feature selection leakage with pipelines |
 | 35 | `35_pca_pipeline.py` | Reduce dimensionality with PCA inside a pipeline |
+| 36 | `36_custom_scorer.py` | Optimize a custom F-beta score with GridSearchCV |
 
 See `answer_key.md` for suggested takeaways after working through the scripts.
+
+## Run all exercises at once
+
+To run every numbered script in order and check that none crash:
+
+```bash
+python run_all_exercises.py
+```
+
+The runner exits with code `1` and prints error details if any exercise fails.
